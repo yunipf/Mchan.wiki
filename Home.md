@@ -13,3 +13,6 @@ http://ameblo.jp/yukisku/entry-12033215790.html
 
 * ListBoxで選択されている項目の取得と設定  
 http://dobon.net/vb/dotnet/control/lbselectitem.html
+
+* Invokeの使い方  
+http://so-zou.jp/software/tech/programming/c-sharp/thread/invoke-control.htm
