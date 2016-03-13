@@ -16,3 +16,6 @@ http://dobon.net/vb/dotnet/control/lbselectitem.html
 
 * Invokeの使い方  
 http://so-zou.jp/software/tech/programming/c-sharp/thread/invoke-control.htm
+
+* ルータからグローバルIPを取得  
+http://blogger.weblix.net/2012/10/upnpip-c.html
